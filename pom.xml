@@ -17,6 +17,11 @@
         <artifactId>owlook-base</artifactId>
         <version>1.0.0</version>
       </dependency>
+      <dependency>
+        <groupId>space.sadfox</groupId>
+        <artifactId>owlook</artifactId>
+        <version>1.0.0</version>
+      </dependency>
       <!-- JAXB -->
       <dependency>
         <groupId>jakarta.xml.bind</groupId>
